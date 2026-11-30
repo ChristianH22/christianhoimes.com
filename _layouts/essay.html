@@ -1,0 +1,35 @@
+---
+layout: default
+---
+<article class="essay">
+  <header class="essay-header">
+    <p class="meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      &middot; {{ content | number_of_words | divided_by: 230 | plus: 1 }} min read
+    </p>
+    <h1>{{ page.title }}</h1>
+    {% if page.description %}<p class="dek">{{ page.description }}</p>{% endif %}
+  </header>
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  {% include substack.html %}
+
+  {% assign essays = site.essays | sort: "date" | reverse %}
+  {% assign newer = nil %}{% assign older = nil %}
+  {% for e in essays %}
+    {% if e.url == page.url %}
+      {% assign i = forloop.index0 %}
+      {% assign newer_i = i | minus: 1 %}
+      {% assign older_i = i | plus: 1 %}
+      {% if i > 0 %}{% assign newer = essays[newer_i] %}{% endif %}
+      {% assign older = essays[older_i] %}
+    {% endif %}
+  {% endfor %}
+  <nav class="pager" aria-label="More essays">
+    {% if older %}<a class="older" href="{{ older.url | relative_url }}"><small>&larr; Older</small>{{ older.title }}</a>{% else %}<span></span>{% endif %}
+    {% if newer %}<a class="newer" href="{{ newer.url | relative_url }}"><small>Newer &rarr;</small>{{ newer.title }}</a>{% endif %}
+  </nav>
+</article>

@@ -1,0 +1,20 @@
+---
+title: Projects
+permalink: /projects/
+---
+<h1 class="page-title">Projects</h1>
+<p class="page-intro">Things I've built, from startups to research.</p>
+
+<ul class="project-list">
+  {% for p in site.data.projects %}
+  <li>
+    <div class="project-head">
+      <h2>{% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h2>
+      {% if p.year %}<span class="year">{{ p.year }}</span>{% endif %}
+    </div>
+    {% if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
+    <p>{{ p.description }}</p>
+    {% if p.tags %}<p class="tags">{{ p.tags | join: " · " }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>

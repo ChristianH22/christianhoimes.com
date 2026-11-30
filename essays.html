@@ -1,0 +1,19 @@
+---
+title: Essays
+permalink: /essays/
+---
+<h1 class="page-title">Essays</h1>
+<p class="page-intro">Writing on AI, medicine, and the technology shaping what comes next.</p>
+
+<ul class="essay-index">
+  {% assign essays = site.essays | sort: "date" | reverse %}
+  {% for e in essays %}
+  <li>
+    <time datetime="{{ e.date | date_to_xmlschema }}">{{ e.date | date: "%B %-d, %Y" }}</time>
+    <h2><a href="{{ e.url | relative_url }}">{{ e.title }}</a></h2>
+    {% if e.description %}<p>{{ e.description }}</p>{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+{% include substack.html %}

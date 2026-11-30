@@ -1,0 +1,44 @@
+# Projects, shown top to bottom on /projects/.
+# To add one, copy a block below and edit it. Only "name" and "description" are required.
+#
+# - name: Project Name
+#   role: Founder            (optional)
+#   year: 2026               (optional)
+#   link: https://...        (optional)
+#   description: One or two sentences about it.
+#   tags: [Python, ML]       (optional)
+
+- name: Kinemata
+  role: Founder
+  description: A computer vision platform that turns a smartphone video into a motion analysis for physical therapists. Built alongside the clinicians who use it and backed by Northwestern University's startup incubator, The Garage.
+  tags: [Computer vision, Biomechanics, Healthcare]
+
+- name: Deal RAG
+  year: 2026
+  link: https://github.com/ChristianH22/deal_rag
+  description: A custom retrieval-augmented generation system and interface for M&A legal due diligence. Work in progress.
+  tags: [Python, LLMs, RAG]
+
+- name: Live
+  year: 2026
+  link: https://github.com/ChristianH22/Live
+  description: A mobile web app for discovering informal live music in the East Village and Lower East Side, from the jazz nights, open mics, and brunch sets that the big ticketing apps don't aggregate.
+  tags: [TypeScript, Next.js]
+
+- name: Arrhythmia Detection with Neural Architecture Search
+  year: 2025
+  link: https://github.com/ChristianH22/cardiac_arrhythmia_detection
+  description: Using neural architecture search to find compact, accurate networks for detecting cardiac arrhythmias from ECG signals in the PTB-XL dataset.
+  tags: [Python, Deep learning, Signal processing]
+
+- name: MAX78000 Statistical Benchmark
+  year: 2025
+  link: https://github.com/ChristianH22/max_benchmark
+  description: A benchmarking rig that records the power characteristics of neural network inference on the MAX78000 microcontroller to quantify the performance of a neural architecture search.
+  tags: [C, Embedded ML, Hardware]
+
+- name: Mental Health Statistics
+  year: 2024
+  link: https://github.com/ChristianH22/MentalHealthStatistics
+  description: Analyzing the mental health impact of COVID-19 by running BERTweet over roughly 1.6 million social media posts.
+  tags: [Python, NLP, Data analysis]

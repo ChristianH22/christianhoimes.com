@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80' font-family='Georgia,serif'>C</text></svg>">
+  {% feed_meta %}
+  {% seo %}
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-name" href="{{ '/' | relative_url }}">Christian Hoimes</a>
+      <nav class="site-nav" aria-label="Main">
+        {% assign current = page.url | split: '/' | slice: 1 | first %}
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/essays/' | relative_url }}"{% if current == 'essays' %} aria-current="page"{% endif %}>Essays</a>
+        <a href="{{ '/projects/' | relative_url }}"{% if current == 'projects' %} aria-current="page"{% endif %}>Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; {{ site.time | date: '%Y' }} Christian Hoimes</span>
+      <span class="footer-links">
+        <a href="mailto:{{ site.author.email }}">Email</a>
+        <a href="{{ site.author.linkedin }}">LinkedIn</a>
+        <a href="{{ site.author.github }}">GitHub</a>
+        <a href="{{ site.author.substack }}">Substack</a>
+      </span>
+    </div>
+  </footer>
+</body>
+</html>

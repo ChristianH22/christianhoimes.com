@@ -1,0 +1,43 @@
+title: Christian Hoimes
+description: Engineer, strategy consultant, and founder writing about AI, medicine, and the future of technology.
+url: "https://christianhoimes.com"
+baseurl: ""
+lang: en
+
+author:
+  name: Christian Hoimes
+  email: christianhoimes402@gmail.com
+  linkedin: https://www.linkedin.com/in/christian-hoimes1/
+  github: https://github.com/ChristianH22
+  substack: https://christianhoimes.substack.com/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+
+collections:
+  essays:
+    output: true
+    permalink: /essays/:name/
+
+defaults:
+  - scope: { path: "", type: essays }
+    values: { layout: essay }
+  - scope: { path: "" }
+    values: { layout: default }
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+feed:
+  collections:
+    essays:
+      path: /essays/feed.xml
+
+exclude:
+  - README.md
+  - .gitignore
+  - assets/images/garage_presenting.jpeg
