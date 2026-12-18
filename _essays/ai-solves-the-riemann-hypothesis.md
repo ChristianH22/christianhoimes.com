@@ -1,12 +1,12 @@
 ---
-title: "AI Solves the Unsolvable"
+title: "Crisis in Mathematics: AI Answers a 150-Year-Old Question"
 date: 2026-12-17
 description: "AI-assisted proofs were submitted for hundreds of unsolved math problems, including the Riemann Hypothesis. If AI can solve the most technical problems, what human skills will matter most?"
 ---
 
 <figure>
-  <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/1.jpeg' | relative_url }}" alt="Colour plot of the Riemann zeta function in the complex plane" loading="lazy">
-  <figcaption><em>The Riemann zeta function plotted in the complex plane. The non-trivial zeros, where the colours meet in a point, all sit on a single vertical line, exactly as the Riemann Hypothesis predicts. Source: <a href="https://commons.wikimedia.org/wiki/File:Complex_zeta.jpg">Jan Homann, Wikimedia Commons</a></em></figcaption>
+  <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/1.png' | relative_url }}" alt="Polar graph of the Riemann zeta function along the critical line, drawn as loops through the origin" loading="lazy">
+  <figcaption><em>The Riemann zeta function traced along the critical line. Every time a loop passes through the origin, the function hits a zero, and the Riemann Hypothesis says every non-trivial zero lies on this line. Source: <a href="https://commons.wikimedia.org/wiki/File:Zeta_polar.svg">Linas Vepstas and Geek3, Wikimedia Commons</a>, CC BY-SA 3.0</em></figcaption>
 </figure>
 
 AI-assisted proofs were submitted to several hundred previously unsolved math problems in the later half of 2026. Amongst the submitted was the proof to the Riemann Hypothesis, a mystery that has puzzled mathematicians for over 150 years. There is strong conviction amongst the math community that the logic holds.
