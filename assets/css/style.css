@@ -125,7 +125,8 @@ time, .meta, .year, .tags, .role { font-family: var(--sans); font-size: 0.8125re
 .bio { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 5.5rem); align-items: start; scroll-margin-top: 2rem; }
 .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; filter: grayscale(1) contrast(1.05); }
 .bio-text { max-width: var(--read); }
-.bio h2 { font-size: clamp(2rem, 3.6vw, 3rem); margin: 0 0 1.5rem; }
+.bio .section-label { padding-bottom: 1rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--ink); }
+.bio p:first-of-type { font-size: clamp(1.3rem, 2vw, 1.6rem); line-height: 1.45; margin-bottom: 1.5rem; }
 .bio p { margin: 0 0 1rem; }
 @media (max-width: 48rem) {
   .bio { grid-template-columns: 1fr; gap: 1.75rem; }
@@ -174,8 +175,11 @@ time, .meta, .year, .tags, .role { font-family: var(--sans); font-size: 0.8125re
 .prose figcaption em { font-style: normal; }
 /* On computers, images break out wider than the text column. */
 @media (min-width: 62rem) {
-  .prose figure { width: min(60rem, 100vw - 2 * var(--gutter)); margin-left: 50%; transform: translateX(-50%); }
+  .prose figure:not([class]) { width: min(60rem, 100vw - 2 * var(--gutter)); margin-left: 50%; transform: translateX(-50%); }
 }
+/* Optional smaller sizes, set per image with <figure class="...">. */
+.prose figure.fig-md img { max-width: min(100%, 32rem); }   /* fig-col: text-column width */
+.prose figure.fig-sm img { max-width: min(100%, 19rem); }
 
 .substack-note {
   margin: 3rem 0 0; padding: 1.25rem 0; border-block: 1px solid var(--faint);

@@ -5,7 +5,7 @@ description: "AI-assisted proofs were submitted for hundreds of unsolved math pr
 image: /assets/images/essays/ai-solves-the-riemann-hypothesis/cover.png
 ---
 
-<figure>
+<figure class="fig-col">
   <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/cover.png' | relative_url }}" alt="Glowing loops of the Riemann zeta function along the critical line, all meeting at a single bright point" loading="lazy">
   <figcaption><em>The Riemann zeta function traced along the critical line. Every time a loop passes through the bright point at the centre, the function hits a zero, and the Riemann Hypothesis says every non-trivial zero lies on this line.</em></figcaption>
 </figure>
@@ -22,14 +22,14 @@ Here, I will first provide a simple introduction to the Millennium Prize Problem
 
 In mathematics, the Millennium Prize Problems are a list of 7 problems mathematicians have been trying to solve for nearly 200 years; one of which is the Riemann Hypothesis, first proposed by Bernhard Riemann in 1859. At the turn of the 21st century, the Clay Mathematics Institute of Cambridge, Massachusetts proposed an award of $1M to each solution, including the Riemann Hypothesis, elevating consciousness to the math community and directing attention to these solutions.
 
-<figure>
+<figure class="fig-sm">
   <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/2.jpeg' | relative_url }}" alt="Portrait of Bernhard Riemann, 1863" loading="lazy">
   <figcaption><em>Bernhard Riemann in 1863, four years after proposing the hypothesis. Source: <a href="https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg">Wikimedia Commons</a></em></figcaption>
 </figure>
 
 So, what is the Riemann Hypothesis? Concretely, the Riemann Hypothesis is the “standard deviation from the average distribution of prime numbers”; simply put, it is a conjecture that allows you to estimate the count of prime numbers that fall below a certain number within a specific range. For example, it will tell you the number of primes that fall below the number X is Y, plus or minus Z – the plus or minus Z bound is the inequality that the Riemann Hypothesis solves.
 
-<figure>
+<figure class="fig-md">
   <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/3.png' | relative_url }}" alt="Graph comparing the actual count of primes with two estimates, up to 100,000" loading="lazy">
   <figcaption><em>The actual number of primes below each number up to 100,000 (red) compared with two estimates (green and blue). The Riemann Hypothesis describes how far the real count can stray from the better estimate (blue). Source: <a href="https://commons.wikimedia.org/wiki/File:PrimeNumberTheorem.svg">Wikimedia Commons</a>, CC BY-SA 3.0</em></figcaption>
 </figure>
