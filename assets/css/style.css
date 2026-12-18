@@ -204,6 +204,21 @@ time, .meta, .year, .tags, .role { font-family: var(--sans); font-size: 0.8125re
 .project-list .role { margin-top: 0.15rem; }
 .tags { margin-top: 0.7rem !important; }
 
+/* ---------- Books ---------- */
+.book-group { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 1rem 2.5rem; padding-block: 1.75rem; border-top: 1px solid var(--ink); }
+.book-group .section-label { padding-top: 0.55rem; }
+.book-list { list-style: none; padding: 0; margin: 0; }
+.book-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 0.25rem 2rem; padding-block: 0.45rem; }
+.book-list li + li { border-top: 1px solid var(--faint); }
+.book-title { font-size: 1.3rem; font-style: italic; }
+.book-author { font-family: var(--sans); font-size: 0.8125rem; color: var(--muted); text-align: right; }
+@media (max-width: 48rem) {
+  .book-group { grid-template-columns: 1fr; }
+  .book-group .section-label { padding-top: 0; }
+  .book-list li { flex-direction: column; }
+  .book-author { text-align: left; }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

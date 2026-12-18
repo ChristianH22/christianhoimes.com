@@ -1,0 +1,22 @@
+---
+title: Books
+permalink: /books/
+---
+<h1 class="page-title">Books</h1>
+<p class="page-intro">Books I have read.</p>
+
+<div class="book-groups">
+  {% for g in site.data.books %}
+  <section class="book-group reveal">
+    <h2 class="section-label">{{ g.topic }}</h2>
+    <ul class="book-list">
+      {% for b in g.books %}
+      <li>
+        <span class="book-title">{{ b.title }}</span>
+        <span class="book-author">{{ b.author }}{% if b.note %}, {{ b.note }}{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>

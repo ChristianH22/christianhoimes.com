@@ -1,0 +1,39 @@
+# Books, shown on /books/ grouped by topic, top to bottom.
+# To add a book, add a "- title / author" pair under the right topic.
+# "note" is optional (e.g. a translator).
+
+- topic: History
+  books:
+    - title: The Grand Strategy of the Byzantine Empire
+      author: Edward N. Luttwak
+    - title: The New Byzantines
+      author: Sean Mathews
+
+- topic: Philosophy
+  books:
+    - title: The Republic
+      author: Plato
+
+- topic: Religion
+  books:
+    - title: Mere Christianity
+      author: C. S. Lewis
+
+- topic: Business & Strategy
+  books:
+    - title: Zero to One
+      author: Peter Thiel
+    - title: The Art of Strategy
+      author: Avinash Dixit & Barry Nalebuff
+    - title: How to Win Friends and Influence People
+      author: Dale Carnegie
+    - title: American Trojan
+      author: C. L. Max Nikias
+
+- topic: Fiction
+  books:
+    - title: The Iliad
+      author: Homer
+      note: translated by Richmond Lattimore
+    - title: Of Mice and Men
+      author: John Steinbeck
