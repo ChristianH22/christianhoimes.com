@@ -2,6 +2,7 @@
 title: "Resurrection with CRISPR-Cas9"
 date: 2025-09-09
 description: "DNA is the building block to life, and CRISPR-Cas9 is the architect."
+image: /assets/images/essays/resurrection-with-crispr-cas9/1.jpeg
 ---
 
 <figure>

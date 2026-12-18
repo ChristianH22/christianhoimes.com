@@ -1,0 +1,8 @@
+<li class="card reveal">
+  <a href="{{ include.essay.url | relative_url }}">
+    {% if include.essay.image %}<div class="card-img"><img src="{{ include.essay.image | relative_url }}" alt="" loading="lazy"></div>{% endif %}
+    <time datetime="{{ include.essay.date | date_to_xmlschema }}">{{ include.essay.date | date: "%B %-d, %Y" }}</time>
+    <h3>{{ include.essay.title }}</h3>
+    {% if include.essay.description %}<p>{{ include.essay.description }}</p>{% endif %}
+  </a>
+</li>

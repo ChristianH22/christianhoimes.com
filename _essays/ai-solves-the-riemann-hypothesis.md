@@ -2,6 +2,7 @@
 title: "Crisis in Mathematics: AI Answers a 150-Year-Old Question"
 date: 2026-12-17
 description: "AI-assisted proofs were submitted for hundreds of unsolved math problems, including the Riemann Hypothesis. If AI can solve the most technical problems, what human skills will matter most?"
+image: /assets/images/essays/ai-solves-the-riemann-hypothesis/cover.png
 ---
 
 <figure>

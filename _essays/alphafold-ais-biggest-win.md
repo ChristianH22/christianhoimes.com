@@ -2,6 +2,7 @@
 title: "AlphaFold: AI's biggest win"
 date: 2025-08-12
 description: "AlphaFold has revolutionized biology and medicine. But how does it actually work?"
+image: /assets/images/essays/alphafold-ais-biggest-win/1.jpeg
 ---
 
 <figure>

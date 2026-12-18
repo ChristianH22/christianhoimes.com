@@ -8,13 +8,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='80' font-family='Georgia,serif'>C</text></svg>">
+  <script>document.documentElement.classList.add('js')</script>
   {% feed_meta %}
   {% seo %}
 </head>
-<body>
+<body{% if page.url == '/' %} class="home"{% endif %}>
   <header class="site-header">
     <div class="wrap">
-      <a class="site-name" href="{{ '/' | relative_url }}">Christian Hoimes</a>
+      <a class="site-mark" href="{{ '/' | relative_url }}" aria-label="Home" title="Home"><span aria-hidden="true">C</span></a>
       <nav class="site-nav" aria-label="Main">
         {% assign current = page.url | split: '/' | slice: 1 | first %}
         <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
@@ -23,6 +24,8 @@
       </nav>
     </div>
   </header>
+
+  {% if page.url == '/' %}{% include hero.html %}{% endif %}
 
   <main class="wrap">
     {{ content }}
@@ -39,5 +42,6 @@
       </span>
     </div>
   </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
 </html>

@@ -7,7 +7,7 @@ permalink: /projects/
 
 <ul class="project-list">
   {% for p in site.data.projects %}
-  <li>
+  <li class="reveal">
     <div class="project-head">
       <h2>{% if p.link %}<a href="{{ p.link }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h2>
       {% if p.year %}<span class="year">{{ p.year }}</span>{% endif %}

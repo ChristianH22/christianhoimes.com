@@ -2,6 +2,7 @@
 title: "Can AI Truly Innovate?"
 date: 2026-08-12
 description: "What separates human intelligence from the intelligence of an LLM, and can a machine create something genuinely new?"
+image: /assets/images/essays/can-ai-truly-innovate/1.jpeg
 ---
 
 <figure>

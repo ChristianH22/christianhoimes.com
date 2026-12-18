@@ -5,15 +5,9 @@ permalink: /essays/
 <h1 class="page-title">Essays</h1>
 <p class="page-intro">To innovate, we must first understand the world around us. Here, I explore how things work, the history that shaped us, and the technologies shaping who we will become.</p>
 
-<ul class="essay-index">
+<ul class="card-grid">
   {% assign essays = site.essays | sort: "date" | reverse %}
-  {% for e in essays %}
-  <li>
-    <time datetime="{{ e.date | date_to_xmlschema }}">{{ e.date | date: "%B %-d, %Y" }}</time>
-    <h2><a href="{{ e.url | relative_url }}">{{ e.title }}</a></h2>
-    {% if e.description %}<p>{{ e.description }}</p>{% endif %}
-  </li>
-  {% endfor %}
+  {% for e in essays %}{% include essay-card.html essay=e %}{% endfor %}
 </ul>
 
 {% include substack.html %}
