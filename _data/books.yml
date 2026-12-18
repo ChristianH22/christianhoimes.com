@@ -1,6 +1,7 @@
 # Books, shown on /books/ grouped by topic, top to bottom.
 # To add a book, add a "- title / author" pair under the right topic.
 # "note" is optional (e.g. a translator).
+# "status" is optional (e.g. In progress) and shows as a small label.
 
 - topic: History
   books:
@@ -39,6 +40,7 @@
     - title: The Iliad
       author: Homer
       note: translated by Richmond Lattimore
+      status: In progress
     - title: Of Mice and Men
       author: John Steinbeck
     - title: The Shipping Man

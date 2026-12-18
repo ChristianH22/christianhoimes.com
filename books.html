@@ -14,6 +14,7 @@ permalink: /books/
       <li>
         <span class="book-title">{{ b.title }}</span>
         <span class="book-author">{{ b.author }}{% if b.note %}, {{ b.note }}{% endif %}</span>
+        {% if b.status %}<span class="book-status">{{ b.status }}</span>{% endif %}
       </li>
       {% endfor %}
     </ul>
