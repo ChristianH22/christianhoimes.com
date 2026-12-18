@@ -5,8 +5,8 @@ description: "AI-assisted proofs were submitted for hundreds of unsolved math pr
 ---
 
 <figure>
-  <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/1.png' | relative_url }}" alt="Polar graph of the Riemann zeta function along the critical line, drawn as loops through the origin" loading="lazy">
-  <figcaption><em>The Riemann zeta function traced along the critical line. Every time a loop passes through the origin, the function hits a zero, and the Riemann Hypothesis says every non-trivial zero lies on this line. Source: <a href="https://commons.wikimedia.org/wiki/File:Zeta_polar.svg">Linas Vepstas and Geek3, Wikimedia Commons</a>, CC BY-SA 3.0</em></figcaption>
+  <img src="{{ '/assets/images/essays/ai-solves-the-riemann-hypothesis/cover.png' | relative_url }}" alt="Glowing loops of the Riemann zeta function along the critical line, all meeting at a single bright point" loading="lazy">
+  <figcaption><em>The Riemann zeta function traced along the critical line. Every time a loop passes through the bright point at the centre, the function hits a zero, and the Riemann Hypothesis says every non-trivial zero lies on this line.</em></figcaption>
 </figure>
 
 AI-assisted proofs were submitted to several hundred previously unsolved math problems in the later half of 2026. Amongst the submitted was the proof to the Riemann Hypothesis, a mystery that has puzzled mathematicians for over 150 years. There is strong conviction amongst the math community that the logic holds.
